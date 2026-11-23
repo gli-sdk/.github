@@ -31,7 +31,7 @@
       <td>
         <a href="https://github.com/gli-sdk/GHand-Python-SDK">GHand Python SDK</a><br>
         Python SDK for GHand.<br>
-        📖 <a href="https://fcnzogxju7xr.feishu.cn/docx/PlY7dUod5o3tZYxzXiUc0BN1nyd">Python SDK Dev Docs</a><br>
+        📖 <a href="https://fcnzogxju7xr.feishu.cn/docx/LXejd2Vvdo1aJrxOhnscyDbUnhd">Python SDK Dev Docs</a><br>
         Python SDK Developer Documentation.
       </td>
     </tr>
@@ -39,7 +39,7 @@
       <td>
         <a href="https://github.com/gli-sdk/GHand-Cpp-SDK">GHand C++ SDK</a><br>
         C++ SDK for GHand.<br>
-        📖 <a href="https://fcnzogxju7xr.feishu.cn/docx/Ex2Gd2i5RoJZzcxtIyPcSAW8nVg">C++ SDK Dev Docs</a><br>
+        📖 <a href="https://fcnzogxju7xr.feishu.cn/docx/OCcndFkK7oyRTExM2jCcWfaNnzg">C++ SDK Dev Docs</a><br>
         C++ SDK Developer Documentation.
       </td>
     </tr>
@@ -55,18 +55,12 @@
     </tr>
     <!-- ===== ROS ===== -->
     <tr>
-      <td colspan="1" rowspan="2" align="center">
+      <td colspan="1" rowspan="1" align="center">
         <b>ROS</b>
       </td>
       <td>
         <a href="https://github.com/gli-sdk/GHand-ROS2">GHand ROS 2 Driver</a><br>
         ROS 2 driver for GHand control.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/gli-sdk/ros2_control_demos">GHand ROS 2 Control Demos</a><br>
-        ROS 2 Control demos for GHand.
       </td>
     </tr>
     <!-- ===== Simulation ===== -->
