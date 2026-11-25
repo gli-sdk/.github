@@ -49,7 +49,7 @@
         <b>Digital Assets</b>
       </td>
       <td>
-        <a href="https://github.com/gli-sdk/GHand-Assets">GHand Asserts</a><br>
+        <a href="https://github.com/gli-sdk/GHand-Assets">GHand Assets</a><br>
         Up-to-date URDF, MJCF, and USD assets for GHand 5. Recommended for ROS 2, Isaac Sim, MuJoCo, and modern simulation workflows.
       </td>
     </tr>
