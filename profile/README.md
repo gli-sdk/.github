@@ -83,13 +83,13 @@
         <b>Ecosystem</b>
       </td>
       <td>
-        <a href="https://github.com/gli-sdk/unitree-g1-ghand">GHand + Unitree R1</a><br>
+        <a href="https://github.com/gli-sdk/GHand-Unitree-R1">GHand + Unitree R1</a><br>
         GHand integration with Unitree R1 humanoid robot<br>
       </td>
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/gli-sdk/ur3-ghand">GHand + UR3</a><br>
+        <a href="https://github.com/gli-sdk/GHand-UR3">GHand + UR3</a><br>
         GHand integration with UR3 collaborative robot arm. 
       </td>
     </tr>
