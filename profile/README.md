@@ -73,13 +73,13 @@
       </td>
     </tr>
     <tr>
-      <td><a href="https://github.com/gli-sdk/ghand-mujoco">GHand MuJoCo</a><br>
+      <td><a href="https://github.com/gli-sdk/GHand-MuJoCo">GHand MuJoCo</a><br>
         MuJoCo simulation environment for GHand.
       </td>
     </tr>
     <!-- ===== Ecosystem ===== -->
     <tr>
-      <td colspan="1" rowspan="2" align="center">
+      <td colspan="1" rowspan="3" align="center">
         <b>Ecosystem</b>
       </td>
       <td>
@@ -91,6 +91,12 @@
       <td>
         <a href="https://github.com/gli-sdk/GHand-UR3">GHand + UR3</a><br>
         GHand integration with UR3 collaborative robot arm. 
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/gli-sdk/GHand-RM75">GHand + RM75</a><br>
+        GHand integration with the RM75 collaborative robot arm.
       </td>
     </tr>
   </tbody>
