@@ -99,6 +99,15 @@
         GHand integration with the RM75 collaborative robot arm.
       </td>
     </tr>
+    <tr>
+      <td colspan="1" rowspan="1" align="center">
+        <b>Research &amp; Demos</b>
+      </td>
+      <td>
+        <a href="https://github.com/gli-sdk/GHand-Agent">GHand + Agent</a><br>
+        Multimodal LLM-driven dexterous manipulation with visual and tactile feedback.
+      </td>
+    </tr>
   </tbody>
 </table>
 
