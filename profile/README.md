@@ -101,7 +101,7 @@
     </tr>
     <tr>
       <td colspan="1" rowspan="1" align="center">
-        <b>Research &amp; Demos</b>
+        <b>Research</b>
       </td>
       <td>
         <a href="https://github.com/gli-sdk/GHand-Agent">GHand + Agent</a><br>
